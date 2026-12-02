@@ -12,11 +12,11 @@ function Navbar() {
 
   return (
     
-<header className='fixed top-4 left-1/2 z-50 w-[94%] max-w-7xl -translate-x-1/2 sm:top-6 sm:w-[92%]'>
+<header className='fixed top-0 left-0 z-50 w-full'>
 
         {/* Main Navbar */}
 
-    <div className='relative flex items-center justify-between rounded-2xl border border-white/20 bg-black/20 px-4 py-3 shadow backdrop-blur-xl sm:px-6 md:px-8 lg:px-10'>
+    <div className='relative flex w-full items-center justify-between rounded-none border-b border-white/20 bg-[#252525] px-4 py-3 shadow-lg backdrop-blur-xl sm:px-6 md:px-8 lg:px-10'>
 
         {/* Logo/Website Name */}
 
@@ -28,10 +28,10 @@ function Navbar() {
             <img 
             src="RealmRoam.png"
             alt="RealmRoam Logo"
-            className='h-auto w-36 max-w-[150px] sm:h-8 sm:w-8'
+            className='h-8 w-8 shrink-0 object-contain'
             />
 
-            <h1 className='text-lg font-bold tracking-wide sm-text-xl'>
+            <h1 className='text-lg font-bold tracking-wide sm:text-xl'>
             RealmRoam
             </h1>
         </NavLink>
@@ -39,7 +39,7 @@ function Navbar() {
     {/* Desktop Navigation */}
 
     <nav className='hidden lg:block'>
-        <ul className='flex items-center gap xl:gap-8'>
+        <ul className='flex items-center gap-5 xl:gap-8'>
             {Navlinks.map((Link, index) =>(
                 <li key={index}>
                     <NavLink
@@ -82,7 +82,7 @@ function Navbar() {
         {/* Mobile/ Tablet Dropdown */}
     
     <div
-    className={`absolute left-0 right-0 top-full mt-3 overflow-hidden rounded-2xl border border-white/20 bg-black/50 shadow-xl backdrop-blur-2xl transition-all duration-300 lg:hidden ${
+    className={`absolute left-0 right-0 top-full mt-0 w-full overflow-hidden rounded-b-2xl border border-white/20 bg-[#252525] shadow-xl transition-all duration-300 lg:hidden ${
         open
         ? "visible translate-y-0 opacity-100"
         : "invisible -translate-y-3 opacity-0 pointer-events-none"
@@ -99,7 +99,7 @@ function Navbar() {
                         `block rounded-xl px-4 py-3 text-sm font-medium transition duration-300 ${
                         isActive
                         ? "bg-white/15 text-white"
-                        : "text-white/80 hover:ng-white/10 hover:text-white"
+                        : "text-white/80 hover:bg-white/10 hover:text-white"
                         }`
                     }
                     >
