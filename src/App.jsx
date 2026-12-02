@@ -10,11 +10,13 @@ import Destinations from "./pages/Destinations";
 import Packages from "./pages/Packages";
 import Offers from "./pages/Offers";
 import Contact from "./pages/Contact";
+import ScrollToTop from "./ScrollToTop";
 
 function App() {
   return (
     <>
       <Navbar />
+      <ScrollToTop />
 
       <Routes>
         <Route path="/" element={<Home />} />
